@@ -3,7 +3,8 @@ param(
   [string]$OutputPath = 'assets/data.js',
   [switch]$TestData,
   [switch]$Provisional,
-  [ValidateRange(0, 8)][int]$MinimumClosedStage = 0
+  [ValidateRange(0, 8)][int]$MinimumClosedStage = 0,
+  [ValidateRange(0, 8)][int]$MaximumClosedStage = 8
 )
 
 Set-StrictMode -Version Latest
@@ -112,7 +113,8 @@ try {
   $tracker = Get-Sheet 'SQO Tracker'
   $workbookStage = [int](Get-Number $calendar 'B5' $true)
   if ($workbookStage -lt 0 -or $workbookStage -gt 8) { throw 'Calendar & Rules!B5 must be a stage from 0 to 8.' }
-  $stage = [Math]::Max($workbookStage, $MinimumClosedStage)
+  if ($MinimumClosedStage -gt $MaximumClosedStage) { throw 'MinimumClosedStage cannot exceed MaximumClosedStage.' }
+  $stage = [Math]::Min([Math]::Max($workbookStage, $MinimumClosedStage), $MaximumClosedStage)
   if ($Provisional -and $stage -ne 1) { throw '-Provisional is supported for stage 1 only.' }
 
   $stageColumns = @(@('G'), @('H'), @('I'), @('J', 'K'), @('L'), @('M'), @('N'), @('O'))

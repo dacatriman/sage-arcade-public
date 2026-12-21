@@ -1,8 +1,8 @@
 window.ARCADE_SCORES = {
-  "closedStage": 4,
+  "closedStage": 6,
   "provisional": false,
   "testData": false,
-  "updatedAt": "2026-12-09T15:48:15+01:00",
+  "updatedAt": "2026-12-21T11:17:57+01:00",
   "mqlMarkets": {
     "Spain": {
       "Sage 50": {
@@ -61,11 +61,11 @@ window.ARCADE_SCORES = {
     "A": {
       "products": {
         "Sage 50 + Active": {
-          "actual": 210.0,
+          "actual": 270.0,
           "target": 385.0
         },
         "Sage 200": {
-          "actual": 39.0,
+          "actual": 47.0,
           "target": 63.0
         },
         "X3": {
@@ -77,11 +77,11 @@ window.ARCADE_SCORES = {
     "B": {
       "products": {
         "Sage 50 + Active": {
-          "actual": 217.0,
+          "actual": 264.0,
           "target": 447.0
         },
         "Sage 200": {
-          "actual": 22.0,
+          "actual": 30.0,
           "target": 57.0
         },
         "X3": {
@@ -93,11 +93,11 @@ window.ARCADE_SCORES = {
     "C": {
       "products": {
         "Sage 50 + Active": {
-          "actual": 120.0,
+          "actual": 176.0,
           "target": 268.0
         },
         "Sage 200": {
-          "actual": 35.0,
+          "actual": 53.0,
           "target": 107.0
         },
         "X3": {
